@@ -267,20 +267,19 @@ app.all('/app/api/*', (req, res) => {
   console.log(`[API MISS] ${req.method} ${req.originalUrl}`);
   res.json({ items: [] });
 });
-app.all('/my/:org/*', (req, res, next) => {
-  const isApi = req.headers['x-request-id'] ||
-                (req.headers.accept && req.headers.accept.includes('application/json'));
-  if (isApi) {
-    console.log(`[API MISS] ${req.method} ${req.originalUrl}`);
-    return res.json({ items: [] });
-  }
-  next();
+app.all('/my/:org/*', (req, res) => {
+  console.log(`[API MISS] ${req.method} ${req.originalUrl}`);
+  res.json({ items: [] });
 });
 
 // ── SPA fallback: serve index.html for all non-API routes ───────────────
 app.get('*', (req, res) => {
   if (req.path === '/' || req.path === '/app' || req.path === '/app/') {
     return res.redirect(302, `/app/my/${ORG}/applicants`);
+  }
+  // Return 404 for missing static files (JS/CSS chunks) instead of HTML
+  if (req.path.startsWith('/static/') && (req.path.endsWith('.js') || req.path.endsWith('.css'))) {
+    return res.status(404).type('text/plain').send('Not found');
   }
   const idx = path.join(WEB_DIR, 'index.html');
   if (fs.existsSync(idx)) {
@@ -296,13 +295,57 @@ const wss = new WebSocketServer({ server, path: '/' });
 
 wss.on('connection', (ws, req) => {
   console.log(`[WS] client connected from ${req?.socket?.remoteAddress}`);
-  // Send a welcome message so SPA knows connection is alive
-  ws.send(JSON.stringify({ type: 'connected', ts: Date.now() }));
+  const url = req?.url || '';
+  
+  // Main WebSocket (wss.huntflow.ru/websocket)
+  if (url.includes('/websocket')) {
+    ws.send(JSON.stringify({ seq: 0, messages: [] }));
+  }
+  // Elixir widget WebSocket (elixir-widget.huntflow.ru/api/socket/websocket)
+  else if (url.includes('/socket/websocket') || url.includes('/elixir')) {
+    // Wait for phx_join messages and respond with phx_reply ok
+  }
+  // Generic WebSocket
+  else {
+    ws.send(JSON.stringify({ type: 'connected', ts: Date.now() }));
+  }
+  
   // Heartbeat every 30s
   const heartbeat = setInterval(() => {
-    if (ws.readyState === ws.OPEN) ws.send(JSON.stringify({ type: 'ping', ts: Date.now() }));
+    if (ws.readyState === ws.OPEN) {
+      if (url.includes('/websocket')) {
+        ws.send(JSON.stringify({ seq: 0, messages: [] }));
+      } else {
+        ws.send(JSON.stringify({ type: 'ping', ts: Date.now() }));
+      }
+    }
   }, 30000);
-  ws.on('message', (msg) => { /* accept any message, no-op */ });
+  
+  ws.on('message', (msg) => {
+    const text = msg.toString();
+    // Handle Phoenix/Absinthe protocol messages
+    if (text.startsWith('[')) {
+      try {
+        const data = JSON.parse(text);
+        if (Array.isArray(data) && data.length >= 4) {
+          const [joinRef, ref, topic, event, payload] = data;
+          // Respond to phx_join with phx_reply ok
+          if (event === 'phx_join') {
+            ws.send(JSON.stringify([joinRef, ref, topic, 'phx_reply', { status: 'ok', response: {} }]));
+          }
+          // Respond to doc (subscription) with phx_reply ok
+          else if (event === 'doc') {
+            ws.send(JSON.stringify([joinRef, ref, topic, 'phx_reply', { status: 'ok', response: { data: {} } }]));
+          }
+          // Respond to heartbeat
+          else if (event === 'heartbeat') {
+            ws.send(JSON.stringify([joinRef, ref, topic, 'phx_reply', { status: 'ok', response: {} }]));
+          }
+        }
+      } catch {}
+    }
+  });
+  
   ws.on('close', () => clearInterval(heartbeat));
   ws.on('error', () => clearInterval(heartbeat));
 });
