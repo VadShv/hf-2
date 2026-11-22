@@ -84,7 +84,8 @@ for (const [key, route] of Object.entries(ROUTE_MAP)) {
     .replace(/wss:\/\/huntflow\.ru/g, 'ws://localhost:' + PORT)
     .replace(/https:\/\/elixir-widget\.huntflow\.ru/g, 'http://localhost:' + PORT + '/elixir')
     .replace(/wss:\/\/elixir-widget\.huntflow\.ru/g, 'ws://localhost:' + PORT + '/elixir')
-    .replace(/https:\/\/sentry-new\.huntflow\.ru/g, 'http://localhost:' + PORT);
+    .replace(/https:\/\/sentry-new\.huntflow\.ru/g, 'http://localhost:' + PORT)
+    .replace(/https:\/\/store\.huntflow\.ru/g, 'http://localhost:' + PORT);
 
   let responseData;
   if (body && (mimeType || '').includes('json')) {
