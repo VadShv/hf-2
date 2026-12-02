@@ -1,1 +1,5 @@
-(self.webpackChunk = self.webpackChunk || []).push([[5268],{}]);
+"use strict";
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="c9c0fa84-9893-50f0-aa6b-ded4cc3720a8")}catch(e){}}();
+(self.webpackChunkjusthunt_frontend=self.webpackChunkjusthunt_frontend||[]).push([[5268],{65268:function(n,e,r){r.r(e),r.d(e,{default:function(){return s}});var t=r(63775),u=r(48543);var o={name:"SimpleWrapper"},a=r(80369);function i(n){function e(){this.$i18n=this.$options._i18n}var r;n._i18n=(0,a.B3)(void 0,undefined),n.beforeCreate=(r=n.beforeCreate,Array.isArray(r)?[e].concat(r):r?[e,r]:[e]),delete n._Ctor}var f=r(63460);i(o);var s=(0,f.A)(o,[["render",function(n,e,r,o,a,i){const f=(0,t.g2)("router-view");return(0,t.uX)(),(0,t.Wv)(f,null,{default:(0,t.k6)(({Component:e})=>[((0,t.uX)(),(0,t.Wv)((0,t.$y)(e),(0,u._B)((0,t.Ng)(n.$route.params)),null,16))]),_:1})}]])}}]);
+//# sourceMappingURL=5268.7e7ff1778bdc2a50a924.js.map
+//# debugId=c9c0fa84-9893-50f0-aa6b-ded4cc3720a8

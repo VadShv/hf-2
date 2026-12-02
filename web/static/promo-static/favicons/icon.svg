@@ -1,0 +1,1717 @@
+
+
+
+  
+  
+
+
+
+  
+
+
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>Страница не найдена - Хантфлоу</title>
+
+    
+  
+      
+      <link rel="preload" href="/static/promo-static/landing-2021/dist/fonts/_Graphik-400.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="preload" href="/static/promo-static/landing-2021/dist/fonts/_Graphik-500.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="preload" href="/static/promo-static/landing-2021/dist/fonts/_Graphik-600.woff2" as="font" type="font/woff2" crossorigin>
+      <link rel="preload" href="/static/promo-static/landing-2021/dist/fonts/_Graphik-700.woff2" as="font" type="font/woff2" crossorigin>
+    
+  <link rel="preload" href="/static/promo-static/landing-2021/dist/404.bundle.js?ad3f3ea1a57b37410068c15b5e555309fa912509a5a00502227463687e75aa6c" as="script" />
+
+
+    <meta
+      name="description"
+      content="Хантфлоу — система автоматизации рекрутмента, которая помогает закрывать вакансии в срок. C Хантфлоу подбор персонала становится быстрым и удобным."
+    >
+
+    
+      <meta
+  property="og:url"
+  content="https://huntflow.ru/static/promo-static/favicons/icon.svg"
+>
+
+<meta
+  property="og:title"
+  content="Страница не найдена - Хантфлоу"
+>
+
+<meta
+  property="og:description"
+  content="Хантфлоу — система автоматизации рекрутмента, которая помогает закрывать вакансии в срок. C Хантфлоу подбор персонала становится быстрым и удобным."
+>
+
+
+
+<meta
+  property="og:type"
+  content="article"
+>
+
+<meta
+  property="og:locale"
+  content="ru"
+>
+
+<meta
+  property="og:site_name"
+  content="Хантфлоу"
+>
+
+<meta
+  name="twitter:card"
+  content="summary_large_image"
+>
+
+    
+
+    
+      
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="format-detection" content="telephone=no" />
+
+
+    
+
+    
+      
+        
+<link
+  rel="icon"
+  href="/static/promo-static/favicons/favicon.ico"
+  sizes="any"
+>
+<link
+  rel="icon"
+  href="/static/promo-static/favicons/icon.svg"
+  type="image/svg+xml"
+>
+<link
+  rel="apple-touch-icon"
+  href="/static/promo-static/favicons/apple-touch-icon.png?7980af12d97281280b9218c4978e6e565e1367c8035fed58fd5f6bb855787616"
+>
+<link
+  rel="manifest"
+  href="/static/promo-static/favicons/manifest.webmanifest"
+>
+
+      
+    
+    <link
+  rel="canonical"
+  href="https://huntflow.ru/static/promo-static/favicons/icon.svg"
+>
+
+
+    
+  
+  <link rel="stylesheet" href="/static/promo-static/landing-2021/dist/404.bundle.css?caf155212ee2d3e0a4b1b708e6806034f718378e106dcb8e053094be67aacf28" />
+
+
+    <script>
+      window.dataLayer = [];
+      window.region = "ru";
+    </script>
+
+    
+  </head>
+  <body data-region="ru" data-page="/static/promo-static/favicons/icon.svg">
+    
+
+
+
+<script>
+  window.ymid = "37066580";
+
+  document.addEventListener("click", (e) => {
+    const target = e.target;
+    let event;
+
+    if (target.dataset.event) {
+      event = target.dataset.event;
+    } else if (target.closest("[data-event]")) {
+      event = target.closest("[data-event]").dataset.event;
+    }
+
+    if (event) {
+      // Google Analytics
+      dataLayer.push({
+        event: "gaEvent",
+        eventcategory: event,
+        eventaction: "click",
+      });
+
+      // Яндекс Метрика
+      if (window.ym) {
+        // если предок кликнутого элемента или предок элемента с data-event содержит класс js-watch-video-form,
+        // то в Яндекс событие не отправляем
+        const hasClosest = typeof target.closest === "function";
+        const dataEventEl = hasClosest ? target.closest("[data-event]") : null;
+        const insideWatchForm = hasClosest && (target.closest(".js-watch-video-form") || (dataEventEl && dataEventEl.closest(".js-watch-video-form")));
+
+        if (!insideWatchForm) {
+          ym("37066580", "reachGoal", event, {});
+        }
+      }
+    }
+
+    return true;
+  });
+
+  // Login
+  document.addEventListener('click', (e) => {
+    const { target } = e;
+    const loginUrl = "/login";
+
+    if (target.getAttribute('href') === loginUrl || target.closest[`href=${ loginUrl }`]) {
+      if (window.ym) {
+        ym(37066580, 'reachGoal', 'press_login_button');
+      }
+    }
+
+    return true;
+  });
+
+  // #bez-opyta
+  window.bezOpytaMetrics = function () {
+    return {
+      bo_stat: () => ym(37066580, 'reachGoal', 'bo_stat'),
+      bo_risk: () => ym(37066580, 'reachGoal', 'bo_risk'),
+      bo_trend: () => ym(37066580, 'reachGoal', 'bo_trend'),
+      bo_feedback: () => ym(37066580, 'reachGoal', 'bo_feedback'),
+
+      bo_howz: () => ym(37066580, 'reachGoal', 'bo_howz'),
+      bo_myth: () => ym(37066580, 'reachGoal', 'bo_myth'),
+      bo_topz: () => ym(37066580, 'reachGoal', 'bo_topz'),
+      bo_zwant: () => ym(37066580, 'reachGoal', 'bo_zwant'),
+
+      bo_tezis: () => ym(37066580, 'reachGoal', 'bo_tezis'),
+      bo_read_pomnit: () => ym(37066580, 'reachGoal', 'bo_read_pomnit'),
+      bo_read_motiv: () => ym(37066580, 'reachGoal', 'bo_read_motiv'),
+      bo_read_rukovod: () => ym(37066580, 'reachGoal', 'bo_read_rukovod'),
+      bo_read_nanimat: () => ym(37066580, 'reachGoal', 'bo_read_nanimat'),
+      bo_read_poddezh: () => ym(37066580, 'reachGoal', 'bo_read_poddezh'),
+    };
+  };
+
+  // Roistat
+  const roistatEventSend = (data) => {
+    fetch('/events/roistat', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(data),
+    });
+  };
+
+  window.downloadEmail = function (clientEmail, participateUrl) {
+    dataLayer.push({
+      event: "gaEvent",
+      eventcategory: "emails-subscribe",
+      eventaction: "click",
+    });
+
+    if (window.ym) {
+      ym("37066580", "reachGoal", "emails-subscribe");
+    }
+
+    if (window._tmr) {
+      _tmr.push({
+        type: "reachGoal",
+        id: 3282288,
+        goal: "emails-subscribe"
+      });
+    }
+
+    roistat.event.send('emails-subscribe', {
+      "email": clientEmail,
+      "url": participateUrl
+    });
+
+    return true;
+  };
+
+  window.downloadGuide = function (clientEmail, participateUrl) {
+    dataLayer.push({
+      event: "gaEvent",
+      eventcategory: "wp_all-guides",
+      eventaction: "click",
+    });
+
+    if (window.ym) {
+      ym("37066580", "reachGoal", "wp_all-guides", {});
+    }
+
+    if (window._tmr) {
+      _tmr.push({
+        type: "reachGoal",
+        id: 3282288,
+        goal: "wp_all-guides"
+      });
+    }
+
+    roistat.event.send('lead-magnet-download', {
+      "email": clientEmail,
+      "url": participateUrl
+    });
+
+    //TG
+    if (window.tgp) {
+      tgp('event','tbwdLdvx-EqgWR0e8');
+    }
+
+    return true;
+  };
+
+  //
+  // DEMO REQUEST
+  //
+  window.openDemoRequestModal = function () {
+    const location = window.location;
+    const url = location.origin + location.pathname;
+    const event = 'lead_button';
+
+    // Google Analytics
+    dataLayer.push({
+      event: "gaEvent",
+      eventcategory: event,
+      eventaction: "click",
+    });
+
+    // Яндекс Метрика
+    if (window.ym) {
+      ym("37066580", "reachGoal", event, {});
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Открыли форму заявки на демо',
+        visit: roistat.visit,
+        data: {
+          url: url
+        },
+      },
+    ];
+
+    roistatEventSend(data);
+  }
+
+  window.submitDemoRequestForm = function () {
+    const isEventsPage = window.location.pathname.includes('/events/');
+    const thankYouVariant = document
+      .querySelector('[data-event-thank-you-variant]')
+      ?.dataset.eventThankYouVariant;
+
+    // Авито
+    if (window._apxl && window._apxl.sendEvent) {
+      window._apxl.sendEvent({ type: 'reachGoal', id: 8522778, goalName: "lead" });
+    }
+
+    // Google Analytics
+    dataLayer.push({
+      event: "gaEvent",
+      eventcategory: "lead_form",
+      eventaction: "sent",
+    });
+
+    // Яндекс Метрика
+    if (window.ym) {
+      ym("37066580", "reachGoal", "lead_nov", {});
+
+      if (isEventsPage && thankYouVariant === 'old') {
+        ym("37066580", "reachGoal", "lead_typage_events", {});
+      }
+
+      if (isEventsPage && thankYouVariant === 'new') {
+        ym("37066580", "reachGoal", "lead_typage_events", {});
+      }
+    }
+
+    // VK
+    if (window._tmr) {
+      _tmr.push({
+        type: 'reachGoal',
+        id: 3282288,
+        goal: 'lead_form'
+      });
+    }
+
+    //TG
+    if (window.tgp) {
+      tgp('event','tbwdLdvx-751IYShP');
+    }
+
+    return true;
+  };
+
+  //
+  // 10 лет Хантфлоу (/10-let)
+  //
+  window.clickDemoRequestButtonOnTenYears = function() {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'press_button_10let');
+    }
+
+    return true;
+  };
+
+  window.submitDemoRequestFormOnTenYears = function () {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'lead_10let');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Лид 10 лет',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+
+    //TG
+    if (window.tgp) {
+      tgp('event','tbwdLdvx-751IYShP');
+    } 
+
+    return true;
+  };
+
+  window.submitDemoRequestFormOnPromo2026 = function () {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'lead_newyear2025');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Лид (Новогодняя акция 25)',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+
+    return true;
+  };
+
+  window.submitReviewFormOnPromo2026 = function () {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'yandex-form_submit');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Новогодняя акция 2025 - Отправка Яндекс-формы',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+
+    return true;
+  };
+
+  //
+  // Лид с формы leadPlan в Roistat
+  //
+  window.leadPlanToRoistatOnRequestFormSend = function (leadPlanId, pageUrl) {
+  window.roistat.event.send(
+    'leadplan_popup_lead',
+    {
+      name: '[Leadplan Pop-up] Отправка заявки',
+      data: {
+        id: leadPlanId,
+        url: pageUrl
+      }
+    }
+  )
+
+  return true;
+};
+
+  //
+  // EVENT FORM
+  //
+  window.submitEventForm = function () {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, "reachGoal", "reg_all-events");
+    }
+
+    // VK
+    if (window._tmr) {
+      _tmr.push({
+        type: "reachGoal",
+        id: 3282288,
+        goal: "reg_all-events"
+      });
+    }
+
+    //TG
+    if (window.tgp) {
+      tgp('event','tbwdLdvx-hPXN4wYq');
+    }
+
+    return true;
+  };
+
+  // Прошедшие эвенты
+  window.submitPastEventForm = function () {
+    if (window.ym) {
+      // Яндекс Метрика
+      ym(37066580, "reachGoal", "event_subscribe");
+
+      // Roistat
+      const data = [
+        {
+          id: 'event_subscribe',
+          name: '[Events] Подписка с формы прошедшего ивента',
+          visit: roistat.visit,
+        },
+      ];
+
+      roistatEventSend(data);
+    }
+
+    return true;
+  };
+
+  window.submitEventFormCustom = function (events) {
+    // Яндекс Метрика
+    const eventYm = events.ym;
+
+    if (eventYm) {
+      ym(37066580, "reachGoal", eventYm);
+    }
+  }
+
+  //
+  // НАЁМ 2026 (/events/forum-2026)
+  //
+  window.subscribeAfterNaem26 = function () {
+    // Google Analytics
+    dataLayer.push({
+      event: 'gaEvent',
+      eventcategory: 'subscribe_after_naem26',
+      eventaction: 'sent',
+    });
+
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'subscribe_after_naem26');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Подписка на рассылку с лендинга Наем26',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  //
+  // НАЁМ 2025 (/events/forum-2025)
+  //
+  window.subscribeAfterNaem25 = function () {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'subscribe_after_naem25');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Подписка на рассылку с лендинга Наем25',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  //
+  // НАЁМ 2024 (/events/forum-2024)
+  //
+  window.subscribeAfterNaem24 = function () {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'subscribe_after_naem24');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Подписка на рассылку с лендинга Наем24',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  //
+  // Reports скачивание презентации (/features/reports)
+  //
+  window.reportsPdfDownload = function () {
+    if (window.ym) {
+      ym(window.ymid, 'reachGoal', 'preza_download');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Скачивание pdf презы',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  //
+  // Отправка формы для просмотра записи ивента
+  //
+  window.watchEventRecording = function () {
+    if (window.ym) {
+      ym(window.ymid, 'reachGoal', 'watch-rec-event');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: '[Events] Смотреть запись ивента',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  //
+  // Отправка первого шага формы запроса на демо
+  //
+  window.demoRequestFirstStep = function () {
+    if (window.ym) {
+      ym(window.ymid, 'reachGoal', 'lead_step1');
+    }
+
+    roistatEventSend([{
+      name: 'Первый шаг формы заявки',
+      visit: roistat.visit,
+    }])
+  }
+
+  // НАЁМ 2025
+  window.buttonBuyLandingNayom25 = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom25');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет лендинг НАЁМ25',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom25Offline = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom25_offline');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет Оффлайн лендинг НАЁМ25',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom25Online = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom25_online');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет Онлайн лендинг НАЁМ25',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom25Hybrid = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom25_hybrid');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет Гибрид лендинг НАЁМ25',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom25Vip = function () {
+  ym(37066580, 'reachGoal', 'button_buy_landing_nayom25_vip');
+
+  const data = [
+    {
+      name: 'Кнопка купить билет VIP лендинг НАЁМ25',
+      visit: roistat.visit,
+    },
+  ];
+
+    roistatEventSend(data);
+  };
+
+  // НАЁМ 2026
+  window.buttonBuyLandingNayom26 = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom26');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет лендинг НАЁМ26',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom26Offline = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom26_offline');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет Оффлайн лендинг НАЁМ26',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom26Online = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom26_online');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет Онлайн лендинг НАЁМ26',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom26Hybrid = function () {
+    ym(37066580, 'reachGoal', 'button_buy_landing_nayom26_hybrid');
+
+    const data = [
+      {
+        name: 'Кнопка купить билет Гибрид лендинг НАЁМ26',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+  };
+
+  window.buttonBuyLandingNayom26Vip = function () {
+  ym(37066580, 'reachGoal', 'button_buy_landing_nayom26_vip');
+
+  const data = [
+    {
+      name: 'Кнопка купить билет VIP лендинг НАЁМ26',
+      visit: roistat.visit,
+    },
+  ];
+
+    roistatEventSend(data);
+  };
+
+
+  // Открытие leadPlan popup
+  window.addEventListener('lp-popup-open', (e) => {
+    ym(37066580, 'reachGoal', e.detail.ym.name);
+
+    const data = [
+      {
+        name: e.detail.roistat.name,
+        visit: roistat.visit,
+        data: {
+          leadplan: e.detail.roistat.leadplan ?? '',
+          url: window.location.href
+        }
+      },
+    ];
+
+    roistatEventSend(data);
+  });
+  
+  //
+  // 11 лет
+  //
+  window.clickDemoRequestButtonOnElevenYears = function() {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'press_button_11let');
+    }
+
+    return true;
+  };
+
+  window.submitDemoRequestFormElevenYears = function () {
+    // Яндекс Метрика
+    if (window.ym) {
+      ym(37066580, 'reachGoal', 'lead_11let');
+    }
+
+    // Roistat
+    const data = [
+      {
+        name: 'Лид 11 лет',
+        visit: roistat.visit,
+      },
+    ];
+
+    roistatEventSend(data);
+
+    return true;
+  };
+</script>
+
+
+
+<template id="gtm-template">
+  <noscript>
+    <iframe
+      src="//www.googletagmanager.com/ns.html?id=GTM-5H9MD4"
+      height="0"
+      width="0"
+      style="display: none; visibility: hidden"
+    ></iframe>
+  </noscript>
+</template>
+<div id="gtm-placeholder"></div>
+
+<script>
+  window.__GTM_ENABLED__ = false;
+  window.enableGTM = () => {
+    if (window.__GTM_ENABLED__) {
+      return;
+    }
+
+    window.__GTM_ENABLED__ = true;
+
+    const template = document.getElementById('gtm-template');
+    const placeholder = document.getElementById('gtm-placeholder');
+    placeholder.innerHTML = template.innerHTML;
+
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({
+        "gtm.start": new Date().getTime(),
+        event: "gtm.js",
+      });
+      var f = d.getElementsByTagName(s)[0],
+        j = d.createElement(s),
+        dl = l !== "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "//www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-5H9MD4");
+  }
+</script>
+
+
+  <script>
+    setTimeout(() => {
+      window.enableGTM();
+    }, 200);
+  </script>
+
+
+
+    
+  
+    <header class="header header--sticky" id="header">
+  <div class="header__inner">
+    <a href="/" class="header__logo">
+      
+        
+          <div class="logo logo--ru">
+
+  <svg
+    role="img"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <title>Хантфлоу</title>
+
+    
+      <!-- Mobile -->
+      <g>
+        <!-- Sign (X) -->
+        <g>
+          
+            <path
+              d="M16.475 0C7.374 0 0 7.02 0 15.68v.64C0 24.98 7.376 32 16.474 32h.001c9.098 0 16.474-7.02 16.474-15.68v-.64C32.95 7.02 25.574 0 16.475 0Z"
+              fill="#25CFE8"
+            />
+            <path
+              d="M24.679 7.88h-3.702l-4.252 5.94h-.43L12.26 7.88H8.414l5.565 8.027L7.96 24.12h3.798l4.442-5.962h.43l4.394 5.962h3.965l-6.019-8.281L24.68 7.88Z"
+              fill="#FFFFFF"
+            />
+          
+        </g>
+        <!-- Text "Хантфлоу" -->
+        <path
+          d="M50.615 9.34h-2.852l-3.277 4.722h-.33L41.044 9.34H38.08l4.289 6.383-4.638 6.53h2.926l3.423-4.741h.332l3.386 4.74h3.056l-4.639-6.585 4.4-6.327ZM69.574 16.614h-4.178v-3.542h-2.3v9.223h2.3v-3.56h4.178v3.56h2.3v-9.223h-2.3v3.542ZM55.816 20.316c-1.472 0-2.503-1.162-2.503-2.657 0-1.623 1.031-2.693 2.503-2.693 1.547 0 2.577 1.07 2.577 2.693 0 1.495-1.03 2.657-2.577 2.657Zm2.65-6.309h-.091c-.479-.627-1.454-1.199-2.834-1.199-2.596 0-4.602 2.158-4.602 4.87 0 2.656 2.006 4.796 4.602 4.796 1.38 0 2.355-.572 2.834-1.2h.092l.129.978h2.116V13.03h-2.116l-.13.977ZM125.835 13.072l-2.669 5.977h-.239l-2.945-5.977h-2.761l4.509 8.817-1.914 4.095h2.761l6.019-12.912h-2.761ZM112.128 20.322c-1.527 0-2.595-1.107-2.595-2.62 0-1.568 1.068-2.656 2.595-2.656 1.546 0 2.632 1.088 2.632 2.656 0 1.513-1.086 2.62-2.632 2.62Zm0-7.471c-2.834 0-4.932 2.158-4.932 4.87 0 2.656 2.098 4.796 4.932 4.796 2.89 0 5.006-2.14 5.006-4.796 0-2.712-2.116-4.87-5.006-4.87ZM97.383 17.794c-.036 1.734-.588 2.27-1.638 2.27h-.165v2.231c2.724.185 4.03-1.18 4.123-4.353l.073-2.748h3.424v7.101h2.3v-9.223h-8.006l-.11 4.723ZM89.653 20.192v-5.017c1.602 0 2.743.96 2.743 2.527 0 1.513-1.141 2.49-2.743 2.49Zm-2.3 0c-1.602 0-2.743-.977-2.743-2.49 0-1.568 1.141-2.527 2.743-2.527v5.017Zm2.3-7.157V9.383h-2.3v3.652c-2.89 0-5.062 1.974-5.062 4.667 0 2.675 2.172 4.63 5.062 4.63v3.69h2.3v-3.69c2.89 0 5.062-1.955 5.062-4.63 0-2.693-2.172-4.667-5.062-4.667ZM73.585 15.194h2.853v7.101h2.3v-7.102h2.872v-2.12h-8.025v2.12Z"
+          fill="#1D1D1F"
+        />
+      </g>
+
+      <!-- Tablet -->
+      <g>
+        <!-- Sign (X) -->
+        <g>
+          
+            <path
+              d="M19.0005 0H18.9995C8.50638 0 0 8.33608 0 18.6192V19.381C0 29.6639 8.50638 38 18.9995 38H19.0005C29.4937 38 38 29.6639 38 19.381V18.6192C38 8.33608 29.4937 0 19.0005 0Z"
+              fill="#25CFE8"
+            />
+            <path
+              d="M28.4618 9.3584H24.1923L19.2893 16.4104H18.7934L14.1384 9.3584H9.70372L16.1217 18.8897L9.18036 28.6415H13.56L18.6834 21.5619H19.1792L24.2474 28.6415H28.8198L21.8786 18.8071L28.4618 9.3584Z"
+              fill="#FFFFFF"
+            />
+          
+        </g>
+        <!-- Text "Хантфлоу" -->
+        <path
+          d="M60.0669 11.208H56.6961L52.825 16.7332H52.4336L48.7583 11.208H45.2569L50.3242 18.6758L44.8437 26.3162H48.3016L52.3466 20.7695H52.7381L56.7396 26.3162H60.3497L54.8693 18.611L60.0669 11.208Z M82.4693 19.7177H77.5326V15.5737H74.8142V26.3653H77.5326V22.1998H82.4693V26.3653H85.1877V15.5737H82.4693V19.7177Z M66.2133 24.0504C64.4736 24.0504 63.2558 22.6907 63.2558 20.9426C63.2558 19.0432 64.4736 17.7914 66.2133 17.7914C68.0401 17.7914 69.258 19.0432 69.258 20.9426C69.258 22.6907 68.0401 24.0504 66.2133 24.0504ZM69.345 16.6689H69.2362C68.6708 15.9352 67.5182 15.2661 65.8871 15.2661C62.8207 15.2661 60.4503 17.7914 60.4503 20.9642C60.4503 24.072 62.8207 26.5757 65.8871 26.5757C67.5182 26.5757 68.6708 25.9066 69.2362 25.1728H69.345L69.4971 26.3167H71.9981V15.5251H69.4971L69.345 16.6689Z M148.944 15.5747L145.791 22.5677H145.508L142.029 15.5747H138.767L144.095 25.8915L141.833 30.6829H145.095L152.206 15.5747H148.944Z M132.751 24.0566C130.946 24.0566 129.685 22.7616 129.685 20.9918C129.685 19.1572 130.946 17.8838 132.751 17.8838C134.578 17.8838 135.861 19.1572 135.861 20.9918C135.861 22.7616 134.578 24.0566 132.751 24.0566ZM132.751 15.3154C129.402 15.3154 126.923 17.8408 126.923 21.0134C126.923 24.1214 129.402 26.6251 132.751 26.6251C136.165 26.6251 138.666 24.1214 138.666 21.0134C138.666 17.8408 136.165 15.3154 132.751 15.3154Z M115.329 21.1C115.285 23.1288 114.633 23.7547 113.393 23.7547H113.197V26.3663C116.416 26.5821 117.96 24.9849 118.069 21.2727L118.156 18.0568H122.201V26.3663H124.919V15.5747H115.459L115.329 21.1Z M106.193 23.906V18.0353C108.085 18.0353 109.433 19.1578 109.433 20.9923C109.433 22.7621 108.085 23.906 106.193 23.906ZM103.475 23.906C101.582 23.906 100.234 22.7621 100.234 20.9923C100.234 19.1578 101.582 18.0353 103.475 18.0353V23.906ZM106.193 15.5318V11.2583H103.475V15.5318C100.06 15.5318 97.4941 17.8412 97.4941 20.9923C97.4941 24.1219 100.06 26.4097 103.475 26.4097V30.7263H106.193V26.4097C109.607 26.4097 112.174 24.1219 112.174 20.9923C112.174 17.8412 109.607 15.5318 106.193 15.5318Z M87.2105 18.0557H90.5813V26.3653H93.2999V18.0557H96.6925V15.5737H87.2105V18.0557Z"
+          fill="#1D1D1F"
+        />
+      </g>
+
+      <!-- Desktop -->
+      <g>
+        <!-- Sign (X) -->
+        <g>
+          
+            <path
+              d="M22.047.688h-.001C10.259.688.704 10.037.704 21.573v.854c0 11.535 9.555 20.886 21.342 20.886h.001c11.787 0 21.342-9.351 21.342-20.886v-.854c0-11.535-9.555-20.886-21.342-20.886Z"
+              fill="#25CFE8"
+            />
+            <path
+              d="M32.675 11.185h-4.796l-5.508 7.91h-.556l-5.23-7.91h-4.98l7.208 10.691-7.797 10.939h4.92l5.755-7.941h.557l5.693 7.941h5.136L25.28 21.784l7.395-10.599Z"
+              fill="#FFFFFF"
+            />
+          
+        </g>
+        <!-- Text "Хантфлоу" -->
+        <path
+          d="M69.841 12.843h-3.936l-4.52 6.493h-.458l-4.292-6.493h-4.089l5.918 8.776-6.4 8.978h4.038l4.724-6.518h.457l4.673 6.518h4.215l-6.4-9.055 6.07-8.699ZM96.001 22.844h-5.765v-4.87h-3.174v12.682h3.174V25.76h5.765v4.895h3.175V17.974H96v4.87ZM77.018 27.934c-2.031 0-3.454-1.598-3.454-3.652 0-2.232 1.423-3.703 3.454-3.703 2.133 0 3.556 1.47 3.556 3.703 0 2.054-1.422 3.652-3.556 3.652Zm3.657-8.674h-.127c-.66-.863-2.006-1.649-3.91-1.649-3.582 0-6.35 2.968-6.35 6.696 0 3.652 2.768 6.594 6.35 6.594 1.904 0 3.25-.786 3.91-1.648h.127l.178 1.344h2.92V17.916h-2.92l-.178 1.344ZM173.633 17.974l-3.683 8.218h-.33l-4.063-8.218h-3.81l6.222 12.124-2.641 5.63h3.809l8.305-17.754h-3.809ZM154.719 27.942c-2.107 0-3.58-1.522-3.58-3.602 0-2.155 1.473-3.652 3.58-3.652 2.134 0 3.632 1.497 3.632 3.652 0 2.08-1.498 3.602-3.632 3.602Zm0-10.272c-3.911 0-6.806 2.968-6.806 6.696 0 3.652 2.895 6.594 6.806 6.594 3.988 0 6.908-2.942 6.908-6.594 0-3.728-2.92-6.696-6.908-6.696ZM134.374 24.467c-.051 2.385-.813 3.12-2.26 3.12h-.229v3.069c3.759.254 5.562-1.623 5.689-5.985l.102-3.78h4.723v9.765h3.175V17.975h-11.048l-.152 6.492ZM123.708 27.765v-6.9c2.209 0 3.784 1.32 3.784 3.476 0 2.08-1.575 3.424-3.784 3.424Zm-3.175 0c-2.209 0-3.784-1.345-3.784-3.425 0-2.155 1.575-3.474 3.784-3.474v6.899Zm3.175-9.841v-5.022h-3.175v5.022c-3.987 0-6.984 2.713-6.984 6.416 0 3.678 2.997 6.367 6.984 6.367v5.072h3.175v-5.072c3.987 0 6.984-2.689 6.984-6.367 0-3.703-2.997-6.416-6.984-6.416ZM101.536 20.891h3.936v9.765h3.175V20.89h3.962v-2.917h-11.073v2.917Z"
+          fill="#1D1D1F"
+        />
+      </g>
+    
+  </svg>
+</div>
+
+        
+      
+    </a>
+    
+      
+        
+          
+
+<nav class="navigation" id="navigation">
+  <ul class="navigation__list" id="navigationList">
+    
+      
+        <li class="is-dropdown">
+          <span data-dropdown-control="collapsed">
+            Преимущества<svg width="10" height="10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.5 3.25 5 6.75l3.5-3.5" stroke="#000" stroke-width="1.8"/>
+            </svg>
+          </span>
+          <ul data-dropdown-list="solutions">
+            <li>
+              <a href="/features/reports">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-reports"></use>
+</svg>
+
+                    Интерактивные отчеты
+                  </dt>
+                  <dd>16+&nbsp;готовых рекрутинговых<br> отчетов для ускорения подбора</dd>
+                </dl>
+              </a>
+            </li>
+            
+              <li>
+                <a href="/calc">
+                  <dl>
+                    <dt>
+                      <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-calc"></use>
+</svg>
+
+                      Калькулятор экономии
+                    </dt>
+                    <dd>Рассчитайте, сколько времени<br> сэкономит вам Хантфлоу</dd>
+                  </dl>
+                </a>
+              </li>
+            
+            <li>
+              <a href="/industry/it">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-it"></use>
+</svg>
+
+                    Для <span class="nowrap">IT-компаний</span>
+                  </dt>
+                  <dd>Решение ключевых задач<br> <span class="nowrap">IT-подбора</span></dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+              <a href="/features/agency">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-agency"></use>
+</svg>
+
+                    Готовая интеграция с&nbsp;AmoCRM
+                  </dt>
+                  <dd>Идеальное решение<br> для кадровых агентств</dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+              <a href="/api">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-api"></use>
+</svg>
+
+                    API для разработчиков
+                  </dt>
+                  <dd>Интегрируйте Хантфлоу с&nbsp;вашими<br> корпоративными системами</dd>
+                </dl>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="is-dropdown">
+          <a href="/premier" data-dropdown-control="collapsed">
+            Премьер<svg width="10" height="10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.5 3.25 5 6.75l3.5-3.5" stroke="#000" stroke-width="1.8"/>
+            </svg>
+          </a>
+          <ul data-dropdown-list="premier">
+            <li>
+              <a href="/premier" class="premier-link">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-premier"></use>
+</svg>
+
+                    Премьер
+                  </dt>
+                  <dd>
+                    <span class="premier-link__title">
+                      <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-premier"></use>
+</svg>
+
+                      Хантфлоу для<br> крупных компаний
+                    </span>
+                    <p class="premier-link__text">Направление по работе с крупными<br> корпоративными клиентами</p>
+                    <span class="button-external premier-link__button">
+                      Перейти на сайт
+                      <svg width="9" height="13" viewBox="0 0 9 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 12L7 6.49929L1 1" stroke="white" stroke-width="2.5"/>
+                      </svg>                        
+                    </span>
+                  </dd>
+                </dl>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="/start">Как перейти</a></li>
+        <li><a href="/cases">Кейсы</a></li>
+      
+      <li><a href="/price" onclick="_txq.push(['track', 'more']);">Тарифы</a></li>
+      
+        <li class="is-dropdown">
+          <span data-dropdown-control="collapsed">
+            О компании<svg width="10" height="10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.5 3.25 5 6.75l3.5-3.5" stroke="#000" stroke-width="1.8"/>
+            </svg>
+          </span>
+          <ul data-dropdown-list="about-company">
+            <li>
+              <a href="/about">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-about"></use>
+</svg>
+
+                    О&nbsp;компании Хантфлоу
+                  </dt>
+                  <dd>Наша миссия&nbsp;&mdash; раскрыть<br> потенциал рекрутеров</dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+                  <a href="/career">
+                      <dl>
+                        <dt>
+                          <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-career"></use>
+</svg>
+
+                          Наши вакансии
+                        </dt>
+                        <dd>Интересные задачи<br> и&nbsp;комфортные условия<br> без бюрократии</dd>
+                      </dl>
+                  </a>
+                </li>
+            <li>
+              <a href="/charity">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-charity"></use>
+</svg>
+
+                    Благотворительность
+                  </dt>
+                  <dd>Помогаем тем, для кого<br> работа&nbsp;&mdash; спасение</dd>
+                </dl>
+              </a>
+            </li>
+          </ul>
+        </li>
+        <li class="is-dropdown">
+          <span data-dropdown-control="collapsed">
+            Медиа<svg width="10" height="10" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.5 3.25 5 6.75l3.5-3.5" stroke="#000" stroke-width="1.8"/>
+            </svg>
+          </span>
+          <ul data-dropdown-list="how-to-hire">
+            <li>
+              <a href="https://huntflow.media/">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-blog"></use>
+</svg>
+
+                    Журнал Хантфлоу
+                  </dt>
+                  <dd>Более 1600 экспертных<br> материалов про&nbsp;HR и&nbsp;рекрутинг</dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+              <a href="/guides">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-guides"></use>
+</svg>
+
+                    Руководства по&nbsp;подбору
+                  </dt>
+                  <dd>Подробные инструкции<br> по&nbsp;выстраиванию рекрутмента</dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+              <a href="/events">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-events"></use>
+</svg>
+
+                    Хантфлоу Конф
+                  </dt>
+                  <dd>Конференции и&nbsp;митапы<br> для&nbsp;<span class="nowrap">HR-профессионалов</span></dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+              <a href="https://huntflow.media/formats/podcasts/">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-insight"></use>
+</svg>
+
+                    Подкаст &laquo;Инсайт&raquo;
+                  </dt>
+                  <dd>Интервью с&nbsp;HR крупнейших<br> компаний</dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+              <a href="/emails">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-email-digest"></use>
+</svg>
+
+                    <span class="nowrap">HR-рассылка</span>
+                  </dt>
+                  <dd>Дайджест с&nbsp;самым важным о&nbsp;HR<br> и&nbsp;подборе каждые две недели</dd>
+                </dl>
+              </a>
+            </li>
+            <li>
+              <a href="https://telegram.me/+jw3MbIRCSMY2MjUy" target="_blank">
+                <dl>
+                  <dt>
+                    <svg role="img">
+  <use xlink:href="/static/promo-static/landing-2021/src/images/blocks/navigation/icons.svg?f905fe6eb918371d21b960fa552b9f294601784145cda3c410d3ed61895d8b5e#icon-telegram"></use>
+</svg>
+
+                    <span class="nowrap">Телеграм-канал</span>
+                  </dt>
+                  <dd>Публикуем только самое важное<br> для рекрутеров и&nbsp;эйчаров</dd>
+                </dl>
+              </a>
+            </li>
+          </ul>
+        </li>
+      
+      <li class="is-button">
+        
+          <button
+            type="button"
+            class="button button--xs button--primary js-navigation-modal-close"
+            data-modal="#demoRequestModal"
+          >Оставить заявку на&nbsp;демо</button>
+        
+      </li>
+      <li class="is-button">
+        <a href="/login" class="button button--xs">Войти</a>
+      </li>
+    
+  </ul>
+  <button
+    type="button"
+    class="navigation__menu-button"
+    id="navigationToggle"
+    aria-label="Меню"
+  >
+<svg
+  class="menu-icon"
+  aria-hidden="true"
+  width="64"
+  height="64"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <rect x="20" y="24" width="24" height="3" rx="1.5" />
+  <rect x="20" y="31" width="24" height="3" rx="1.5" />
+  <rect x="20" y="31" width="24" height="3" rx="1.5" />
+  <rect x="20" y="38" width="24" height="3" rx="1.5" />
+</svg>
+
+</button>
+</nav>
+
+        
+      
+    
+  </div>
+</header>
+
+  
+
+  <main>
+    <article class="error-block">
+      <div class="container">
+        <header>
+          <svg role="img" class="error-block__img" width="197" height="180" viewBox="0 0 197 180" fill="none">
+            <path
+              d="M166.193 60.5817L169.751 71.2566C169.911 71.7355 169.89 72.2569 169.657 72.7049C166.82 78.165 158.914 85.6898 145.5 90.0015C132.858 94.065 117.022 94.1661 109.776 92.2273C109.273 92.0928 108.74 92.1316 108.274 92.3643L77.2202 107.891C77.074 107.964 76.9211 108.021 76.76 108.049C75.1004 108.335 71.2821 108.283 69.0002 106.001C66.7456 103.747 68.8739 99.4037 70.2455 97.7803C70.4067 97.5894 70.6111 97.4529 70.8401 97.3531C82.7673 92.1563 105.292 82.8787 104.5 80.5015C103.5 77.5015 105 66.0016 129 58.0016C147.523 51.8272 160.71 56.3254 165.508 59.6433C165.836 59.87 166.067 60.2036 166.193 60.5817Z"
+              fill="#81E5F5"
+            />
+            <ellipse
+              cx="136.152"
+              cy="73.8898"
+              rx="28.5"
+              ry="9.19423"
+              transform="rotate(-16.6408 136.152 73.8898)"
+              fill="white"
+            />
+            <path
+              d="M29 55.0418C35.8827 64.5391 45.7284 68.853 53.0187 73.2491C53.3349 73.4398 53.6955 73.5418 54.0647 73.5418H56.6166C57.1793 73.5418 57.716 73.7789 58.095 74.1949L76.4477 94.3382C77.2671 95.2376 78.6931 95.203 79.468 94.265L86.7055 85.5038C87.1917 84.9152 87.9707 84.6547 88.7132 84.8326L90.6511 85.2967C91.1924 85.4263 91.7632 85.3245 92.2263 85.0158L92.8352 84.6099C92.9448 84.5368 93.0469 84.4531 93.14 84.36L98.8694 78.6306C99.73 77.77 99.6316 76.3466 98.6669 75.6045C96.7319 74.1158 93.7873 71.8023 92.5 70.542C89.4822 67.5875 86.4802 57.6967 85.5635 52.4207C85.5198 52.169 85.5289 51.9139 85.5852 51.6648L88.5142 38.6935C88.7745 37.5408 87.9837 36.3831 86.8671 35.9961C83.9101 34.9712 79.9403 32.7361 79 30.542C78.1301 28.5122 78.2587 26.7101 78.5857 25.5548C78.7719 24.8969 78.8113 24.155 78.2757 23.73C76.5787 22.3836 72.0204 20.7135 62.5 21.0418C51.1752 21.4323 30.0333 30.1151 21.5925 37.9708C21.2042 38.3322 20.9923 38.8405 21.0284 39.3697C21.3805 44.5283 24.9557 49.4615 28.9115 54.9197L29 55.0418Z"
+              fill="#F4F3EB"
+            />
+            <path
+              d="M93.0003 2C88.7368 2 88.3655 7.25968 88.8029 10.7713C88.9005 11.5553 88.7153 12.3562 88.2218 12.973L87.7225 13.597C87.2922 14.1348 87.2595 14.8892 87.6416 15.4622C88.2787 16.4177 89.6897 16.3969 90.2983 15.423L91.8516 12.9376C92.9808 11.1308 95.4543 10.756 97.063 12.153C100.863 15.4524 105.578 19.5784 106.5 20.5C108 22 112.5 18.5 114 14.5C115.5 10.5 99.0003 2 93.0003 2Z"
+              fill="#FFD95C"
+            />
+            <path
+              d="M31 53C35 59 49 68.5 55.5 72.5L76.5 168L50 169L35 79L31 165.5H5C7.33333 131.667 12.2 62.4 13 56C13.8 49.6 19.3333 42 22 39C23.3333 41.1667 27 47 31 53Z"
+              fill="#C3BDFF"
+            />
+            <path
+              d="M90.5 101C87.7 101 81.6667 96.0001 79 93.5001L87 83.5L90 86.0001C93.3333 85.5001 100.3 84.6001 101.5 85.0001C103 85.5001 96 88.0001 96 89.5001C96 91.0001 103 95.5001 103.5 97.0001C104 98.5001 94 101 90.5 101Z"
+              fill="white"
+            />
+            <path
+              d="M23.3532 45.0254C28.8718 56.8463 50.1047 65.0687 51.9176 72.0648C54.9623 83.7651 72.8 165.949 72.8 165.949L46.2287 167.135L31.4257 73.462L27.2893 163.074L2 162.833C2 162.833 5.80588 109.709 7.09789 72.7081C7.38834 64.3952 8.37993 54.1022 9.96239 48.6842C16.773 25.3338 56.4646 13.0505 71.4379 17.0109C78.9996 19.0112 80.9127 21.8157 83.7571 27.4246C86.4613 32.7521 92.3204 31.9982 95.6456 30.3999C98.9707 28.8017 104.79 19.9159 104.79 19.9159C104.79 19.9159 109.046 22.1273 111.951 18.2071C116.869 11.5628 102.326 1.58135 94.8643 2.01358C89.1254 2.34529 87.0321 11.9548 87.0321 11.9548C87.0321 11.9548 85.9104 9.04986 83.4866 9.44188C80.9828 9.84395 78.3687 15.4127 83.8773 18.5488"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M70.4672 39.6406C70.4672 39.6406 71.1383 61.3425 73.2816 64.8406C78.8302 73.8671 91.1394 86.4922 91.1394 86.4922C91.1394 86.4922 90.5885 90.1812 88.4151 92.9455C86.2417 95.7097 80.583 93.0058 84.3789 89.8897C87.9845 86.9345 99.0516 83.4465 100.764 85.0548C102.487 86.6631 95.3459 87.7085 96.4776 90.0707C97.6094 92.4228 102.717 94.986 103.168 96.5641C103.619 98.1423 100.524 99.6199 93.4029 100.716C86.5923 101.761 79.5714 95.2574 79.5714 95.2574C79.5714 95.2574 61.8137 81.3557 57.2266 70.3992C53.9715 62.6292 52.97 48.3355 52.9199 42.8271"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M97.7378 74.7897C97.7378 74.7897 90.0859 67.4217 88.0828 62.627C85.3986 56.1837 83.4856 47.1974 82.6944 40.5029C81.9032 33.8084 88.1629 35.7082 86.5805 40.7341C83.045 51.9218 74.1211 53.8718 74.1211 53.8718"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M6.75755 165.438L6.37695 177.138C6.37695 177.138 29.6531 178.646 33.9498 176.384C38.2465 174.122 27.2995 169.448 23.5437 168.081"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M50.4935 169.586L50.3633 177.004C50.3633 177.004 76.1033 179.055 81.3314 177.266C86.5595 175.476 74.4307 170.732 71.2858 169.837"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M109.188 80.1068C116.479 72.6785 125.744 68.0346 136.901 64.9285C146.536 62.2447 163.132 61.5109 163.883 66.1348C164.855 70.2158 151.904 79.9058 139.074 83.7657C122.278 88.8217 106.925 87.1029 104.781 79.9259C102.638 72.7489 114.516 62.8378 131.312 57.7817C144.192 53.9017 156.221 54.0123 162.1 57.5103"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M166.687 60.3008C166.687 60.3008 168.91 68.1814 169.08 68.7845C171.224 75.9615 158.234 86.0837 141.437 91.1398C129.589 94.7082 118.452 94.8992 112.172 92.1852"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M146.576 177.605C173.32 177.605 195.001 172.723 195.001 166.699C195.001 160.676 173.32 155.793 146.576 155.793C119.831 155.793 98.1504 160.676 98.1504 166.699C98.1504 172.723 119.831 177.605 146.576 177.605Z"
+              fill="#1D1D1F"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M104.209 94.0384L108.666 91.7466C108.666 91.7466 105.801 90.2087 105.301 86.3789"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M74.8533 96.7422L70.9573 98.4711C70.9573 98.4711 66.5605 101.044 68.854 105.618C71.1476 110.192 77.3272 107.839 77.3272 107.839L85.8504 103.366"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path d="M97.6179 21.2617L94.2227 26.358" stroke="#1D1D1F" stroke-width="3" stroke-linejoin="round" />
+            <path
+              d="M146.382 176.906C173.127 176.906 194.808 172.023 194.808 166C194.808 159.977 173.127 155.094 146.382 155.094C119.638 155.094 97.957 159.977 97.957 166C97.957 172.023 119.638 176.906 146.382 176.906Z"
+              stroke="#1D1D1F"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path d="M126.582 140.619L119.381 127.652" stroke="#1D1D1F" stroke-width="3" stroke-linejoin="round" />
+            <path d="M141.116 136.343L139.354 116.742" stroke="#1D1D1F" stroke-width="3" stroke-linejoin="round" />
+            <path d="M157.273 137.08L161.53 125.289" stroke="#1D1D1F" stroke-width="3" stroke-linejoin="round" />
+          </svg>
+          <h1 class="error-block__title">У&nbsp;нас нет такой страницы, но&nbsp;есть еще много полезного:</h1>
+        </header>
+        <ul class="error-block__navigation">
+          
+            <li>
+              <a href="/">
+                <svg role="img">
+                  <use
+                    xlink:href="/static/promo-static/landing-2021/src/images/blocks/errors/icons.svg?af2fc1407eb9bdb6d1195950bdfddabde15dfda607b47c7e9807abdd5bb7f4c0#icon-main-page"
+                  ></use>
+                </svg>
+                Главная страница
+              </a>
+            </li>
+            <li>
+              <a href="/price">
+                <svg role="img">
+                  <use
+                    xlink:href="/static/promo-static/landing-2021/src/images/blocks/errors/icons.svg?af2fc1407eb9bdb6d1195950bdfddabde15dfda607b47c7e9807abdd5bb7f4c0#icon-price"
+                  ></use>
+                </svg>
+                Тарифы
+              </a>
+            </li>
+            <li>
+              <a href="/start">
+                <svg role="img">
+                  <use
+                    xlink:href="/static/promo-static/landing-2021/src/images/blocks/errors/icons.svg?af2fc1407eb9bdb6d1195950bdfddabde15dfda607b47c7e9807abdd5bb7f4c0#icon-start"
+                  ></use>
+                </svg>
+                Как внедрить Хантфлоу
+              </a>
+            </li>
+            <li>
+              <a href="/features/reports">
+                <svg role="img">
+                  <use
+                    xlink:href="/static/promo-static/landing-2021/src/images/blocks/errors/icons.svg?af2fc1407eb9bdb6d1195950bdfddabde15dfda607b47c7e9807abdd5bb7f4c0#icon-reports"
+                  ></use>
+                </svg>
+                Встроенная аналитика
+              </a>
+            </li>
+            <li>
+              <a href="/premier">
+                <svg role="img">
+                  <use
+                    xlink:href="/static/promo-static/landing-2021/src/images/blocks/errors/icons.svg?af2fc1407eb9bdb6d1195950bdfddabde15dfda607b47c7e9807abdd5bb7f4c0#icon-enterprise"
+                  ></use>
+                </svg>
+                Для крупных клиентов
+              </a>
+            </li>
+            <li>
+              <a href="/industry/it">
+                <svg role="img">
+                  <use
+                    xlink:href="/static/promo-static/landing-2021/src/images/blocks/errors/icons.svg?af2fc1407eb9bdb6d1195950bdfddabde15dfda607b47c7e9807abdd5bb7f4c0#icon-it"
+                  ></use>
+                </svg>
+                Для <span class="nowrap">IT-компаний</span>
+              </a>
+            </li>
+          
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  
+
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__copyright">
+      
+        <p>&copy;&nbsp;ООО &laquo;Хантфлоу&raquo;, 2015&nbsp;&mdash; 2026</p>
+      
+    </div>
+
+    <div class="footer__contents">
+      
+        <section>
+          <h2>Продукт</h2>
+          <ul>
+            <li><a href="/newfeatures">Что такое Хантфлоу</a></li>
+            <li><a href="/price">Тарифы</a></li>
+            <li><a href="/start">Внедрение</a></li>
+            
+              <li><a href="/security">Безопасность</a></li>
+            
+            <li><a href="/api">API</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Преимущества</h2>
+          <ul>
+            <li><a href="/features/reports">Интерактивные отчеты</a></li>
+            
+              <li><a href="/calc">Экономия с&nbsp;Хантфлоу</a></li>
+            
+            <li><a href="/premier">Для крупных клиентов</a></li>
+            <li><a href="/industry/it">Для IT-компаний</a></li>
+            <li><a href="/features/agency">Решение для&nbsp;КА с&nbsp;AmoCRM</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Как нанимать</h2>
+          <ul>
+            <li><a href="https://huntflow.media/">Журнал Хантфлоу</a></li>
+            <li><a href="/guides">Руководства по&nbsp;подбору</a></li>
+            <li><a href="https://huntflow.media/formats/podcasts/">Подкаст &laquo;Инсайт&raquo;</a></li>
+            <li><a href="/events">Митапы и&nbsp;вебинары</a></li>
+            <li><a href="/emails">Рассылка</a></li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Компания</h2>
+          <ul>
+            <li><a href="/about">О&nbsp;компании</a></li>
+            
+              <li><a href="/career/">Карьера в&nbsp;Хантфлоу</a></li>
+            
+            <li><a href="/brand">Фирменный стиль</a></li>
+            <li><a href="/mediakit">Медиакит</a></li>
+          </ul>
+        </section>
+      
+
+      <section>
+        <h2>Официальное</h2>
+        <ul>
+          <li><a href="/docs/terms">Пользовательское соглашение</a></li>
+          <li><a href="/docs/privacy-policy">Политика конфиденциальности</a></li>
+          
+            <li><a href="/docs/documents">Документы</a></li>
+            <li><a href="/docs/about-it">Об ИТ-деятельности</a></li>
+            
+          
+          
+            <li><a href="/security-report">Сообщить об&nbsp;уязвимости</a></li>
+          
+        </ul>
+      </section>
+
+      
+        <section>
+          <h2>Социальные сети</h2>
+          <ul>
+            <li><a href="https://telegram.me/+jw3MbIRCSMY2MjUy" target="_blank">Telegram</a></li>
+            <li><a href="https://vk.com/huntflow" target="_blank">VK</a></li>
+            <li><a href="https://max.ru/huntflow" target="_blank">MAX</a></li>
+          </ul>
+        </section>
+      
+    </div>
+
+    
+      <div
+        class="footer__we-are-the-champions"
+        id="we-are-the-champions"
+      >
+        <p>Хантфлоу&nbsp;&mdash; самая узнаваемая и&nbsp;востребованная система автоматизации рекрутмента по&nbsp;данным <a href="https://thehrd.ru/rating/2025/" target="_blank">всероссийского ежегодного рейтинга TheHRD.ru</a>, опубликованного 30&nbsp;сентября 2025&nbsp;года</p>
+        <p>Хантфлоу&nbsp;&mdash; самая функциональная <span class="nowrap">ATS-система</span> России по&nbsp;данным <a href="https://tedo.ru/ats" target="_blank">независимого исследования &laquo;Технологий Доверия&raquo;</a> (бывшего представительства PwC), опубликованного в&nbsp;I&nbsp;квартале 2024&nbsp;года</p>
+        <p>*&nbsp;Хантфлоу&nbsp;&mdash; рекрутинговая система &#8470;&nbsp;1&nbsp;по&nbsp;объему функциональности среди облачных рекрутинговых систем в&nbsp;России согласно <a href="https://www.tadviser.ru/a/578060?roistat_visit=4183974" target="_blank">исследованию аналитического агентства TAdviser</a>, опубликованному в&nbsp;феврале 2021 года</p>
+      </div>
+    
+  </div>
+</footer>
+
+
+
+    
+      
+        
+
+<div
+  class="cookie-alert"
+  id="cookieAlert"
+  style="display: none;"
+>
+  <div class="cookie-alert__inner">
+    <p class="cookie-alert__text">Пользуясь сайтом, вы&nbsp;соглашаетесь с&nbsp;использованием cookie</p>
+    <button
+      class="cookie-alert__close button"
+      id="cookieAlertClose"
+      type="button"
+    >Закрыть</button>
+  </div>
+</div>
+
+      
+    
+
+    
+  <div
+  class="modal"
+  id="demoRequestModal"
+  aria-hidden="true"
+  aria-modal="true"
+  tabindex="-1"
+>
+  <div class="modal__header">
+    <div class="modal__logo js-modal-close">
+      <div class="logo logo--ru">
+
+  <svg
+    role="img"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <title>Хантфлоу</title>
+
+    
+      <!-- Mobile -->
+      <g>
+        <!-- Sign (X) -->
+        <g>
+          
+            <path
+              d="M16.475 0C7.374 0 0 7.02 0 15.68v.64C0 24.98 7.376 32 16.474 32h.001c9.098 0 16.474-7.02 16.474-15.68v-.64C32.95 7.02 25.574 0 16.475 0Z"
+              fill="#25CFE8"
+            />
+            <path
+              d="M24.679 7.88h-3.702l-4.252 5.94h-.43L12.26 7.88H8.414l5.565 8.027L7.96 24.12h3.798l4.442-5.962h.43l4.394 5.962h3.965l-6.019-8.281L24.68 7.88Z"
+              fill="#FFFFFF"
+            />
+          
+        </g>
+        <!-- Text "Хантфлоу" -->
+        <path
+          d="M50.615 9.34h-2.852l-3.277 4.722h-.33L41.044 9.34H38.08l4.289 6.383-4.638 6.53h2.926l3.423-4.741h.332l3.386 4.74h3.056l-4.639-6.585 4.4-6.327ZM69.574 16.614h-4.178v-3.542h-2.3v9.223h2.3v-3.56h4.178v3.56h2.3v-9.223h-2.3v3.542ZM55.816 20.316c-1.472 0-2.503-1.162-2.503-2.657 0-1.623 1.031-2.693 2.503-2.693 1.547 0 2.577 1.07 2.577 2.693 0 1.495-1.03 2.657-2.577 2.657Zm2.65-6.309h-.091c-.479-.627-1.454-1.199-2.834-1.199-2.596 0-4.602 2.158-4.602 4.87 0 2.656 2.006 4.796 4.602 4.796 1.38 0 2.355-.572 2.834-1.2h.092l.129.978h2.116V13.03h-2.116l-.13.977ZM125.835 13.072l-2.669 5.977h-.239l-2.945-5.977h-2.761l4.509 8.817-1.914 4.095h2.761l6.019-12.912h-2.761ZM112.128 20.322c-1.527 0-2.595-1.107-2.595-2.62 0-1.568 1.068-2.656 2.595-2.656 1.546 0 2.632 1.088 2.632 2.656 0 1.513-1.086 2.62-2.632 2.62Zm0-7.471c-2.834 0-4.932 2.158-4.932 4.87 0 2.656 2.098 4.796 4.932 4.796 2.89 0 5.006-2.14 5.006-4.796 0-2.712-2.116-4.87-5.006-4.87ZM97.383 17.794c-.036 1.734-.588 2.27-1.638 2.27h-.165v2.231c2.724.185 4.03-1.18 4.123-4.353l.073-2.748h3.424v7.101h2.3v-9.223h-8.006l-.11 4.723ZM89.653 20.192v-5.017c1.602 0 2.743.96 2.743 2.527 0 1.513-1.141 2.49-2.743 2.49Zm-2.3 0c-1.602 0-2.743-.977-2.743-2.49 0-1.568 1.141-2.527 2.743-2.527v5.017Zm2.3-7.157V9.383h-2.3v3.652c-2.89 0-5.062 1.974-5.062 4.667 0 2.675 2.172 4.63 5.062 4.63v3.69h2.3v-3.69c2.89 0 5.062-1.955 5.062-4.63 0-2.693-2.172-4.667-5.062-4.667ZM73.585 15.194h2.853v7.101h2.3v-7.102h2.872v-2.12h-8.025v2.12Z"
+          fill="#1D1D1F"
+        />
+      </g>
+
+      <!-- Tablet -->
+      <g>
+        <!-- Sign (X) -->
+        <g>
+          
+            <path
+              d="M19.0005 0H18.9995C8.50638 0 0 8.33608 0 18.6192V19.381C0 29.6639 8.50638 38 18.9995 38H19.0005C29.4937 38 38 29.6639 38 19.381V18.6192C38 8.33608 29.4937 0 19.0005 0Z"
+              fill="#25CFE8"
+            />
+            <path
+              d="M28.4618 9.3584H24.1923L19.2893 16.4104H18.7934L14.1384 9.3584H9.70372L16.1217 18.8897L9.18036 28.6415H13.56L18.6834 21.5619H19.1792L24.2474 28.6415H28.8198L21.8786 18.8071L28.4618 9.3584Z"
+              fill="#FFFFFF"
+            />
+          
+        </g>
+        <!-- Text "Хантфлоу" -->
+        <path
+          d="M60.0669 11.208H56.6961L52.825 16.7332H52.4336L48.7583 11.208H45.2569L50.3242 18.6758L44.8437 26.3162H48.3016L52.3466 20.7695H52.7381L56.7396 26.3162H60.3497L54.8693 18.611L60.0669 11.208Z M82.4693 19.7177H77.5326V15.5737H74.8142V26.3653H77.5326V22.1998H82.4693V26.3653H85.1877V15.5737H82.4693V19.7177Z M66.2133 24.0504C64.4736 24.0504 63.2558 22.6907 63.2558 20.9426C63.2558 19.0432 64.4736 17.7914 66.2133 17.7914C68.0401 17.7914 69.258 19.0432 69.258 20.9426C69.258 22.6907 68.0401 24.0504 66.2133 24.0504ZM69.345 16.6689H69.2362C68.6708 15.9352 67.5182 15.2661 65.8871 15.2661C62.8207 15.2661 60.4503 17.7914 60.4503 20.9642C60.4503 24.072 62.8207 26.5757 65.8871 26.5757C67.5182 26.5757 68.6708 25.9066 69.2362 25.1728H69.345L69.4971 26.3167H71.9981V15.5251H69.4971L69.345 16.6689Z M148.944 15.5747L145.791 22.5677H145.508L142.029 15.5747H138.767L144.095 25.8915L141.833 30.6829H145.095L152.206 15.5747H148.944Z M132.751 24.0566C130.946 24.0566 129.685 22.7616 129.685 20.9918C129.685 19.1572 130.946 17.8838 132.751 17.8838C134.578 17.8838 135.861 19.1572 135.861 20.9918C135.861 22.7616 134.578 24.0566 132.751 24.0566ZM132.751 15.3154C129.402 15.3154 126.923 17.8408 126.923 21.0134C126.923 24.1214 129.402 26.6251 132.751 26.6251C136.165 26.6251 138.666 24.1214 138.666 21.0134C138.666 17.8408 136.165 15.3154 132.751 15.3154Z M115.329 21.1C115.285 23.1288 114.633 23.7547 113.393 23.7547H113.197V26.3663C116.416 26.5821 117.96 24.9849 118.069 21.2727L118.156 18.0568H122.201V26.3663H124.919V15.5747H115.459L115.329 21.1Z M106.193 23.906V18.0353C108.085 18.0353 109.433 19.1578 109.433 20.9923C109.433 22.7621 108.085 23.906 106.193 23.906ZM103.475 23.906C101.582 23.906 100.234 22.7621 100.234 20.9923C100.234 19.1578 101.582 18.0353 103.475 18.0353V23.906ZM106.193 15.5318V11.2583H103.475V15.5318C100.06 15.5318 97.4941 17.8412 97.4941 20.9923C97.4941 24.1219 100.06 26.4097 103.475 26.4097V30.7263H106.193V26.4097C109.607 26.4097 112.174 24.1219 112.174 20.9923C112.174 17.8412 109.607 15.5318 106.193 15.5318Z M87.2105 18.0557H90.5813V26.3653H93.2999V18.0557H96.6925V15.5737H87.2105V18.0557Z"
+          fill="#1D1D1F"
+        />
+      </g>
+
+      <!-- Desktop -->
+      <g>
+        <!-- Sign (X) -->
+        <g>
+          
+            <path
+              d="M22.047.688h-.001C10.259.688.704 10.037.704 21.573v.854c0 11.535 9.555 20.886 21.342 20.886h.001c11.787 0 21.342-9.351 21.342-20.886v-.854c0-11.535-9.555-20.886-21.342-20.886Z"
+              fill="#25CFE8"
+            />
+            <path
+              d="M32.675 11.185h-4.796l-5.508 7.91h-.556l-5.23-7.91h-4.98l7.208 10.691-7.797 10.939h4.92l5.755-7.941h.557l5.693 7.941h5.136L25.28 21.784l7.395-10.599Z"
+              fill="#FFFFFF"
+            />
+          
+        </g>
+        <!-- Text "Хантфлоу" -->
+        <path
+          d="M69.841 12.843h-3.936l-4.52 6.493h-.458l-4.292-6.493h-4.089l5.918 8.776-6.4 8.978h4.038l4.724-6.518h.457l4.673 6.518h4.215l-6.4-9.055 6.07-8.699ZM96.001 22.844h-5.765v-4.87h-3.174v12.682h3.174V25.76h5.765v4.895h3.175V17.974H96v4.87ZM77.018 27.934c-2.031 0-3.454-1.598-3.454-3.652 0-2.232 1.423-3.703 3.454-3.703 2.133 0 3.556 1.47 3.556 3.703 0 2.054-1.422 3.652-3.556 3.652Zm3.657-8.674h-.127c-.66-.863-2.006-1.649-3.91-1.649-3.582 0-6.35 2.968-6.35 6.696 0 3.652 2.768 6.594 6.35 6.594 1.904 0 3.25-.786 3.91-1.648h.127l.178 1.344h2.92V17.916h-2.92l-.178 1.344ZM173.633 17.974l-3.683 8.218h-.33l-4.063-8.218h-3.81l6.222 12.124-2.641 5.63h3.809l8.305-17.754h-3.809ZM154.719 27.942c-2.107 0-3.58-1.522-3.58-3.602 0-2.155 1.473-3.652 3.58-3.652 2.134 0 3.632 1.497 3.632 3.652 0 2.08-1.498 3.602-3.632 3.602Zm0-10.272c-3.911 0-6.806 2.968-6.806 6.696 0 3.652 2.895 6.594 6.806 6.594 3.988 0 6.908-2.942 6.908-6.594 0-3.728-2.92-6.696-6.908-6.696ZM134.374 24.467c-.051 2.385-.813 3.12-2.26 3.12h-.229v3.069c3.759.254 5.562-1.623 5.689-5.985l.102-3.78h4.723v9.765h3.175V17.975h-11.048l-.152 6.492ZM123.708 27.765v-6.9c2.209 0 3.784 1.32 3.784 3.476 0 2.08-1.575 3.424-3.784 3.424Zm-3.175 0c-2.209 0-3.784-1.345-3.784-3.425 0-2.155 1.575-3.474 3.784-3.474v6.899Zm3.175-9.841v-5.022h-3.175v5.022c-3.987 0-6.984 2.713-6.984 6.416 0 3.678 2.997 6.367 6.984 6.367v5.072h3.175v-5.072c3.987 0 6.984-2.689 6.984-6.367 0-3.703-2.997-6.416-6.984-6.416ZM101.536 20.891h3.936v9.765h3.175V20.89h3.962v-2.917h-11.073v2.917Z"
+          fill="#1D1D1F"
+        />
+      </g>
+    
+  </svg>
+</div>
+
+    </div>
+  </div>
+
+  <button class="modal__close-button js-modal-close" type="button">
+    <svg
+  class="close-icon"
+  aria-hidden="true"
+  width="24"
+  height="24"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path stroke-width="3" d="m2 2 20.003 20.002M22.002 2 2 22.002" />
+</svg>
+
+  </button>
+
+  <div class="modal__content">
+    
+      
+
+
+  
+
+
+<section class="form-block js-form-block">
+  <div class="container">
+    <div class="form-block__column">
+      <header class="form-block__header">
+        <h1 class="form-block__title">
+          <span>Закажите персональное демо Хантфлоу</span>
+        </h1>
+        
+      </header>
+      <demo-request-form :autofocus="false" />
+    </div>
+  </div>
+</section>
+
+    
+  </div>
+</div>
+
+
+
+    
+  
+    
+  <script src="/static/promo-static/landing-2021/dist/404.bundle.js?ad3f3ea1a57b37410068c15b5e555309fa912509a5a00502227463687e75aa6c" defer></script>
+
+  </body>
+</html>
