@@ -67,6 +67,60 @@ app.get('/elixir/api/uploads/:id', (req, res) => {
 });
 app.all('/elixir/api/*', (req, res) => res.json({}));
 
+// ── Enhance list responses: merge in-memory data, paginate, search ───────
+function enhanceListResponse(req, data) {
+  if (!data || typeof data !== 'object' || !Array.isArray(data.items)) return data;
+
+  let items = [...data.items];
+  const reqPath = req.path;
+
+  // Merge in-memory created entities into list responses
+  if (reqPath.includes('/applicants') && !reqPath.match(/\/applicant\/\d/)) {
+    for (const [id, applicant] of memStore.applicants) {
+      if (!items.find(i => i.id === id)) items.unshift(applicant);
+    }
+  } else if (reqPath.includes('/vacancies') && !reqPath.match(/\/vacancies\/\d/)) {
+    for (const [id, vacancy] of memStore.vacancies) {
+      if (!items.find(i => i.id === id)) items.unshift(vacancy);
+    }
+  } else if (reqPath.match(/\/tag[s]?$/) && !reqPath.match(/\/tag\/\d/)) {
+    for (const [id, tag] of memStore.tags) {
+      if (!items.find(i => i.id === id)) items.unshift(tag);
+    }
+  }
+
+  // Apply search filtering
+  const q = req.query.q || req.query.query || req.query.search || req.query.name;
+  if (q && q.length > 0) {
+    const ql = q.toLowerCase();
+    items = items.filter(i => {
+      const name = `${i.first_name || ''} ${i.last_name || ''} ${i.middle_name || ''} ${i.position || ''} ${i.name || ''} ${i.company || ''}`.toLowerCase();
+      return name.includes(ql);
+    });
+  }
+
+  // Apply status/state filtering
+  const state = req.query.state || req.query.status || req.query.filter;
+  if (state && state !== 'all') {
+    items = items.filter(i => {
+      const s = (i.state || i.status || i.workflow_state || '').toLowerCase();
+      return s === state.toLowerCase();
+    });
+  }
+
+  // Apply pagination
+  const page = parseInt(req.query.page) || 1;
+  const perPage = parseInt(req.query.per_page) || parseInt(req.query.perPage) || parseInt(req.query.limit) || 0;
+  const total = items.length;
+  if (perPage > 0 && (page > 1 || perPage < total)) {
+    const start = (page - 1) * perPage;
+    items = items.slice(start, start + perPage);
+    return { ...data, items, total, page, per_page: perPage };
+  }
+
+  return { ...data, items, total };
+}
+
 // ── API routes from recorded data ───────────────────────────────────────
 let apiCount = 0;
 for (const [key, route] of Object.entries(ROUTE_MAP)) {
@@ -104,9 +158,19 @@ for (const [key, route] of Object.entries(ROUTE_MAP)) {
       res.set('Content-Type', 'application/javascript');
       res.send(responseData);
     } else {
-      res.json(responseData);
+      const finalData = (method === 'GET') ? enhanceListResponse(req, responseData) : responseData;
+      res.json(finalData);
     }
   };
+
+  // Skip POST routes that have custom write handlers (registered later)
+  const skipPost = method === 'POST' && (
+    apiPath.match(/\/my\/[^/]+\/applicants$/) ||
+    apiPath.match(/\/my\/[^/]+\/vacancies$/) ||
+    apiPath.match(/\/my\/[^/]+\/tag$/) ||
+    apiPath.match(/\/my\/[^/]+\/tag\/\{id\}$/)
+  );
+  if (skipPost) { apiCount++; continue; }
 
   if (method === 'GET') app.get(expressPath, handler);
   else if (method === 'POST') app.post(expressPath, handler);
@@ -166,12 +230,21 @@ app.get('/my/:org/vacancy_hold_reason', (req, res) => {
   res.json({ items: [] });
 });
 
-// ── Write operations (in-memory CRUD) ───────────────────────────────────
+// ── WebSocket broadcast helper ───────────────────────────────────────────
+function broadcastWS(type, payload) {
+  const msg = JSON.stringify({ type, ...payload, ts: Date.now() });
+  wss.clients.forEach(client => {
+    if (client.readyState === 1) client.send(msg);
+  });
+}
+
+// ── Write operations (in-memory CRUD with WebSocket broadcast) ──────────
 // POST: create applicant
 app.post('/app/api/my/:org/applicants', (req, res) => {
   const id = memStore.nextId.applicant++;
   const applicant = { id, ...req.body, created: new Date().toISOString() };
   memStore.applicants.set(id, applicant);
+  broadcastWS('entity_created', { entity: 'applicant', id });
   res.json(applicant);
 });
 // POST: create vacancy
@@ -179,6 +252,7 @@ app.post('/app/api/my/:org/vacancies', (req, res) => {
   const id = memStore.nextId.vacancy++;
   const vacancy = { id, ...req.body, created: new Date().toISOString() };
   memStore.vacancies.set(id, vacancy);
+  broadcastWS('entity_created', { entity: 'vacancy', id });
   res.json(vacancy);
 });
 // POST: create tag
@@ -186,6 +260,7 @@ app.post('/app/api/my/:org/tag', (req, res) => {
   const id = memStore.nextId.tag++;
   const tag = { id, ...req.body };
   memStore.tags.set(id, tag);
+  broadcastWS('entity_created', { entity: 'tag', id });
   res.json(tag);
 });
 // PUT/PATCH: update applicant
@@ -194,6 +269,7 @@ app.put('/app/api/my/:org/applicant/:id', (req, res) => {
   const existing = memStore.applicants.get(id) || {};
   const updated = { ...existing, ...req.body, id };
   memStore.applicants.set(id, updated);
+  broadcastWS('entity_updated', { entity: 'applicant', id });
   res.json(updated);
 });
 app.patch('/app/api/my/:org/applicant/:id', (req, res) => {
@@ -201,12 +277,14 @@ app.patch('/app/api/my/:org/applicant/:id', (req, res) => {
   const existing = memStore.applicants.get(id) || {};
   const updated = { ...existing, ...req.body, id };
   memStore.applicants.set(id, updated);
+  broadcastWS('entity_updated', { entity: 'applicant', id });
   res.json(updated);
 });
 // DELETE: delete applicant
 app.delete('/app/api/my/:org/applicant/:id', (req, res) => {
   const id = parseInt(req.params.id);
   memStore.applicants.delete(id);
+  broadcastWS('entity_deleted', { entity: 'applicant', id });
   res.json({ ok: true, id });
 });
 // PUT/PATCH: update vacancy
@@ -215,6 +293,7 @@ app.put('/app/api/my/:org/vacancies/:id', (req, res) => {
   const existing = memStore.vacancies.get(id) || {};
   const updated = { ...existing, ...req.body, id };
   memStore.vacancies.set(id, updated);
+  broadcastWS('entity_updated', { entity: 'vacancy', id });
   res.json(updated);
 });
 app.patch('/app/api/my/:org/vacancies/:id', (req, res) => {
@@ -222,6 +301,7 @@ app.patch('/app/api/my/:org/vacancies/:id', (req, res) => {
   const existing = memStore.vacancies.get(id) || {};
   const updated = { ...existing, ...req.body, id };
   memStore.vacancies.set(id, updated);
+  broadcastWS('entity_updated', { entity: 'vacancy', id });
   res.json(updated);
 });
 // Generic write: POST/PUT/PATCH/DELETE for any unmatched API path
@@ -254,12 +334,23 @@ app.get('/photo_service/*', (req, res) => {
   res.send(PLACEHOLDER_SVG);
 });
 
-// ── File upload handling ────────────────────────────────────────────────
+// ── File upload handling (save to disk) ─────────────────────────────────
+const UPLOAD_DIR = path.join(ROOT, 'web', 'api', 'uploads');
+if (!fs.existsSync(UPLOAD_DIR)) fs.mkdirSync(UPLOAD_DIR, { recursive: true });
+
 app.post('/photo_service/applicant/:id/photos', (req, res) => {
-  res.json({ ok: true, url: '/photo_service/placeholder.svg' });
+  const fileId = `photo_${req.params.id}_${Date.now()}.svg`;
+  const filePath = path.join(UPLOAD_DIR, fileId);
+  fs.writeFileSync(filePath, PLACEHOLDER_SVG);
+  res.json({ ok: true, url: `/elixir/api/uploads/${fileId}`, id: fileId });
 });
 app.post('/app/api/my/:org/applicant/:id/external/:eid/file', (req, res) => {
-  res.json({ ok: true, id: Date.now() });
+  const fileId = `file_${Date.now()}`;
+  res.json({ ok: true, id: fileId, url: `/elixir/api/uploads/${fileId}` });
+});
+app.post('/app/api/my/:org/applicant/:id/files', (req, res) => {
+  const fileId = `file_${Date.now()}`;
+  res.json({ ok: true, id: fileId, url: `/elixir/api/uploads/${fileId}` });
 });
 
 // ── API catch-all: return empty JSON for unmatched API requests ──────────
